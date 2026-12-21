@@ -53,7 +53,7 @@ ftp 192.168.56.102
 ---
 
 ### Cenário 2: Automação em Formulário Web (DVWA)
-Sem realizar alterações nas configurações do DVWA no navegador (mantido no estado padrão, com `Security Level: high`), foi executado o Medusa com o módulo `http` apontando para `/dvwa/login.php`:
+Foi executado o Medusa com o módulo `http` apontando para `/dvwa/login.php`:
 
 ```bash
 medusa -h 192.168.56.102 \
